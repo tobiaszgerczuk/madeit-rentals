@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Translations are no longer bundled; WordPress.org language packs are used instead. No functional changes.
+
 ## 1.0.3
 
 - Removed the "Tested up to" line from the plugin header (it lives only in readme.txt). No functional changes.

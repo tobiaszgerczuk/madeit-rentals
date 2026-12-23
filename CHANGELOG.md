@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Tested with WordPress 7.2. No functional changes.
+
 ## 1.0.4
 
 - Translations are no longer bundled; WordPress.org language packs are used instead. No functional changes.

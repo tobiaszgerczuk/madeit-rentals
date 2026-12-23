@@ -2,10 +2,10 @@
 Contributors: madeitpl
 Tags: woocommerce, rental, booking, reservation, calendar
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
 Requires Plugins: woocommerce
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,6 +69,9 @@ The bookings table is kept so you do not lose your booking history.
 4. Settings with live preview.
 
 == Changelog ==
+
+= 1.0.5 =
+* Tested with WordPress 7.2. No functional changes.
 
 = 1.0.4 =
 * Translations are no longer bundled; WordPress.org language packs are used instead. No functional changes.
